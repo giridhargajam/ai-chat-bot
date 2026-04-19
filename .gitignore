@@ -7,3 +7,4 @@ terraform/terraform.tfstate
 terraform/terraform.tfstate.backup
 secret.yaml
 *.save
+app.py.save
