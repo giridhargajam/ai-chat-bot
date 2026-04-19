@@ -1,0 +1,31 @@
+---
+- name: AI Chatbot Deployment Playbook
+  hosts: local
+  tasks:
+
+    - name: Check kubectl is installed
+      command: kubectl version --client
+      register: kubectl_output
+
+    - name: Print kubectl version
+      debug:
+        msg: "{{ kubectl_output.stdout }}"
+
+    - name: Get all pods
+      command: kubectl get pods --all-namespaces
+      register: pods_output
+
+    - name: Print pods
+      debug:
+        msg: "{{ pods_output.stdout }}"
+
+    - name: Restart chatbot deployment
+      command: kubectl rollout restart deployment ai-chatbot
+
+    - name: Check chatbot service
+      command: kubectl get svc ai-chatbot-service
+      register: svc_output
+
+    - name: Print service info
+      debug:
+        msg: "{{ svc_output.stdout }}"

@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ai-chatbot
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ai-chatbot
+  template:
+    metadata:
+      labels:
+        app: ai-chatbot
+    spec:
+      containers:
+      - name: ai-chatbot
+        image: giridharaichatbot.azurecr.io/ai-chatbot:latest
+        ports:
+        - containerPort: 8000
+        envFrom:
+        - secretRef:
+            name: chatbot-secrets

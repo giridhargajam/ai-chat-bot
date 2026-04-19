@@ -1,0 +1,21 @@
+Company: AI Chatbot Inc
+Product: AI Chatbot Assistant
+
+FAQ:
+Q: What is this chatbot?
+A: This is an AI-powered chatbot built using Azure OpenAI GPT-4o that answers questions based on company data.
+
+Q: What are the business hours?
+A: Our support is available Monday to Friday, 9 AM to 6 PM EST.
+
+Q: How do I reset my password?
+A: Go to the login page, click "Forgot Password", enter your email, and follow the instructions sent to your inbox.
+
+Q: What is the refund policy?
+A: We offer a 30-day money-back guarantee on all subscriptions. Contact support@aichatbot.com to request a refund.
+
+Q: How do I contact support?
+A: Email us at support@aichatbot.com or call 1-800-AI-CHAT during business hours.
+
+Q: What plans do you offer?
+A: We offer three plans: Basic ($9/month), Pro ($29/month), and Enterprise (custom pricing).
