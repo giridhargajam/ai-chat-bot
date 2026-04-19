@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+*.pyc
+terraform/.terraform/
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+secret.yaml
+*.save
